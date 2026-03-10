@@ -1,0 +1,9 @@
+{
+    "name": "NukeViet Business",
+    "version": "5.0",
+    "description": "Giao diện doanh nghiệp cho NukeViet 5.x",
+    "author": "VINADES.,JSC",
+    "bootstrap": "5.3.3",
+    "grid_columns": 24,
+    "grid_gutter_width": "10px"
+}
